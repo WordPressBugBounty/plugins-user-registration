@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpeverest/user-registration',
-        'pretty_version' => '5.3.3',
-        'version' => '5.3.3.0',
-        'reference' => 'f7b36c974915d9ca12366106f1a898034f7b73a2',
+        'pretty_version' => '5.3.4',
+        'version' => '5.3.4.0',
+        'reference' => '631fe749bc7d40c8047aa43f883a7a52ae7c7447',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -38,9 +38,9 @@
             'dev_requirement' => false,
         ),
         'wpeverest/user-registration' => array(
-            'pretty_version' => '5.3.3',
-            'version' => '5.3.3.0',
-            'reference' => 'f7b36c974915d9ca12366106f1a898034f7b73a2',
+            'pretty_version' => '5.3.4',
+            'version' => '5.3.4.0',
+            'reference' => '631fe749bc7d40c8047aa43f883a7a52ae7c7447',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
