@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the User Registration & Membership plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: User Registration & Membership 5.3.4\n"
+"Project-Id-Version: User Registration & Membership 5.3.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/user-registration\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-08T09:34:50+00:00\n"
+"POT-Creation-Date: 2026-12-14T05:08:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: user-registration\n"
@@ -308,8 +308,8 @@ msgstr ""
 #: includes/admin/class-ur-admin-menus.php:678
 #: includes/class-ur-ajax.php:2644
 #: includes/functions-ur-core.php:9689
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:678
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:786
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:680
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:788
 msgid "Registration Form"
 msgstr ""
 
@@ -368,7 +368,7 @@ msgstr ""
 #: includes/3rd-party/elementor/widgets/class-ur-widgets-membership-listing.php:74
 #: includes/admin/class-ur-admin.php:321
 #: includes/functions-ur-core.php:4176
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1938
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1940
 msgid "Membership Pricing"
 msgstr ""
 
@@ -501,7 +501,7 @@ msgstr ""
 #: includes/class-ur-smart-tags.php:668
 #: includes/functions-ur-core.php:4170
 #: includes/functions-ur-core.php:9707
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1957
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1959
 msgid "My Account"
 msgstr ""
 
@@ -2277,7 +2277,7 @@ msgid "Imported Successfully."
 msgstr ""
 
 #: includes/admin/class-ur-admin-import-export-forms.php:225
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:680
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:682
 msgid "View Form"
 msgstr ""
 
@@ -3050,7 +3050,7 @@ msgstr ""
 #: includes/blocks/block-types/class-ur-block-login-logout-menu.php:42
 #: includes/functions-ur-core.php:4145
 #: includes/functions-ur-core.php:10315
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1951
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1953
 #: templates/form-login-registration.php:45
 #: templates/myaccount/form-login.php:77
 msgid "Login"
@@ -3068,8 +3068,8 @@ msgstr ""
 
 #: includes/admin/class-ur-admin.php:317
 #: includes/class-ur-post-types.php:58
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1933
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1944
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1935
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1946
 #: templates/form-login-registration.php:46
 msgid "Registration"
 msgstr ""
@@ -3424,44 +3424,44 @@ msgstr ""
 msgid "Skip & Deactivate"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:139
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:140
 msgid "Quick Feedback"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:170
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:171
 msgid "Why are you parting ways with the URM plugin?"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:173
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:174
 msgid "Found bugs or errors"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:174
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:175
 msgid "What bugs did you run into?"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:177
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:178
 msgid "Too complex or confusing to use"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:178
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:179
 msgid "What feature felt confusing?"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:181
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:182
 msgid "I no longer need the plugin"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:182
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:183
 msgid "Anything we can improve on our end?"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:185
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:186
 #: includes/class-ur-abilities-connect.php:287
 msgid "Other"
 msgstr ""
 
-#: includes/admin/class-ur-sdk-deactivation-feedback.php:186
+#: includes/admin/class-ur-sdk-deactivation-feedback.php:187
 msgid "Tell us your reason"
 msgstr ""
 
@@ -4952,7 +4952,7 @@ msgstr ""
 
 #: includes/admin/settings/class-ur-settings-membership.php:195
 #: includes/Functions/CoreFunctions.php:1073
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:666
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:668
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:479
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:531
 #: modules/content-restriction/class-urcr-frontend.php:1624
@@ -4961,7 +4961,7 @@ msgstr ""
 
 #: includes/admin/settings/class-ur-settings-membership.php:196
 #: includes/Functions/CoreFunctions.php:1074
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:667
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:669
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:480
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:532
 #: modules/content-restriction/class-urcr-frontend.php:1625
@@ -4970,7 +4970,7 @@ msgstr ""
 
 #: includes/admin/settings/class-ur-settings-membership.php:197
 #: includes/Functions/CoreFunctions.php:1075
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:668
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:670
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:481
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:533
 #: modules/content-restriction/class-urcr-frontend.php:1626
@@ -5134,8 +5134,8 @@ msgstr ""
 #: includes/functions-ur-core.php:12966
 #: includes/functions-ur-core.php:12967
 #: includes/Functions/CoreFunctions.php:904
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1153
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1564
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1155
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1566
 #: modules/membership/includes/Admin.php:1227
 #: modules/membership/includes/Admin/Forms/FormFields.php:106
 #: modules/membership/includes/Admin/Forms/Views/admin-membership.php:89
@@ -5258,8 +5258,8 @@ msgstr ""
 #: includes/admin/settings/class-ur-settings-payment.php:318
 #: includes/functions-ur-core.php:12969
 #: includes/Functions/CoreFunctions.php:905
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1154
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1580
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1156
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1582
 #: modules/membership/includes/Admin.php:1228
 #: modules/membership/includes/Admin/Forms/FormFields.php:107
 #: modules/membership/includes/Admin/Forms/Views/admin-membership.php:90
@@ -9988,25 +9988,25 @@ msgid "Monthly"
 msgstr ""
 
 #: includes/class-ur-install.php:535
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:702
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:704
 msgctxt "Page slug"
 msgid "my-account"
 msgstr ""
 
 #: includes/class-ur-install.php:536
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:703
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:705
 msgctxt "Page title"
 msgid "My Account"
 msgstr ""
 
 #: includes/class-ur-install.php:546
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:692
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:694
 msgctxt "Page slug"
 msgid "registration"
 msgstr ""
 
 #: includes/class-ur-install.php:547
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:693
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:695
 msgctxt "Page title"
 msgid "Registration"
 msgstr ""
@@ -13377,7 +13377,7 @@ msgid "Customize the label shown for your registration link."
 msgstr ""
 
 #: includes/functions-ur-core.php:10226
-#: includes/stats/class-ur-stats.php:754
+#: includes/stats/class-ur-stats.php:785
 #: templates/myaccount/form-login.php:350
 msgid "Not a member yet? Register now."
 msgstr ""
@@ -13449,7 +13449,7 @@ msgstr ""
 
 #: includes/functions-ur-core.php:10457
 #: includes/RestApi/controllers/version1/class-ur-getting-started.php:306
-#: includes/stats/class-ur-stats.php:770
+#: includes/stats/class-ur-stats.php:801
 #: templates/myaccount/form-login.php:152
 msgid "Welcome"
 msgstr ""
@@ -14429,7 +14429,7 @@ msgid "This is a one-time payment"
 msgstr ""
 
 #: includes/Functions/CoreFunctions.php:906
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1155
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1157
 #: modules/membership/includes/Admin.php:1229
 #: modules/membership/includes/Admin/Forms/FormFields.php:108
 #: modules/membership/includes/Admin/Forms/Views/admin-membership.php:91
@@ -14518,95 +14518,95 @@ msgstr ""
 msgid "Please select a valid membership type."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:555
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:557
 msgid "Welcome settings saved successfully."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:608
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:610
 #: modules/functions-ur-modules.php:459
 msgctxt "Page slug"
 msgid "membership-pricing"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:609
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:611
 #: modules/functions-ur-modules.php:460
 msgctxt "Page title"
 msgid "Membership Pricing"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:616
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:618
 #: modules/functions-ur-modules.php:466
 msgctxt "Page slug"
 msgid "thankyou"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:617
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:619
 msgctxt "Page title"
 msgid "ThankYou"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:641
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:731
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:643
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:733
 msgid "View Page"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:642
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:732
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:644
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:734
 msgid " Page"
 msgstr ""
 
 #. translators: %s: Form ID.
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:683
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:685
 msgid "Form Id: %s"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:687
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:689
 msgid "Ready to use"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:697
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:699
 msgctxt "Page slug"
 msgid "login"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:698
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:700
 msgctxt "Page title"
 msgid "Login"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:707
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:709
 msgctxt "Page slug"
 msgid "lost-password"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:708
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:710
 msgctxt "Page title"
 msgid "Lost Password"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:898
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:900
 msgid "Please provide at least one membership."
 msgstr ""
 
 #. translators: 1: Membership plan type 2: Allowed membership plan types.
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:921
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:923
 msgid "Invalid membership type: %1$s. Only %2$s memberships are allowed based on your selection."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:958
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:960
 msgid "Memberships saved successfully."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1058
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1060
 msgid "Membership name is required."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1103
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1105
 #: modules/membership/includes/Admin/Services/MembershipService.php:956
 msgid "Invalid membership data."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1312
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1314
 #: modules/content-restriction/admin/class-urcr-admin-assets.php:373
 #: modules/content-restriction/class-urcr-abilities.php:827
 #: modules/content-restriction/includes/RestApi/controllers/version1/class-urcr-content-access-rules.php:233
@@ -14616,75 +14616,75 @@ msgstr ""
 msgid "Show Message"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1555
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1557
 msgid "Offline Payment"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1556
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1558
 msgid "Accept payments manually via bank transfer, check, or cash."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1565
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1567
 msgid "Accept payments via PayPal."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1581
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1583
 msgid "Accept credit card payments via Stripe."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1661
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1663
 msgid "Offline payment requires bank details."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1679
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1681
 msgid "PayPal requires either an email address or Client ID and Secret."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1680
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1682
 msgid "PayPal requires Client ID and Secret."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1702
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1704
 msgid "Stripe requires test API keys configuration."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1703
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1705
 msgid "Stripe requires live API keys configuration."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1759
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1761
 msgid "Invalid Stripe API credentials. Please verify your keys."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1872
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1874
 msgid "Payment settings saved successfully."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1985
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1987
 msgid "Create Membership"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1990
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:1992
 msgid "Visit Registration"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2055
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2057
 msgid "Success! You're all set!"
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2095
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2099
 msgid "Step skipped."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2120
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2124
 msgid "This step is not accessible with current settings."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2130
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2134
 msgid "Cannot skip ahead to incomplete steps."
 msgstr ""
 
-#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2141
+#: includes/RestApi/controllers/version1/class-ur-getting-started.php:2145
 msgid "Navigation successful."
 msgstr ""
 
